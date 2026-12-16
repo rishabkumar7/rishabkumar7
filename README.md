@@ -60,11 +60,11 @@ For future use
 
 ### ✨ My Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#13](https://github.com/rishabkumar7/CloudNotes/pull/13) in [rishabkumar7/CloudNotes](https://github.com/rishabkumar7/CloudNotes)
-2. 💪 Opened PR [#13](https://github.com/rishabkumar7/CloudNotes/pull/13) in [rishabkumar7/CloudNotes](https://github.com/rishabkumar7/CloudNotes)
-3. 🎉 Merged PR [#9](https://github.com/rishabkumar7/rishab-cloud/pull/9) in [rishabkumar7/rishab-cloud](https://github.com/rishabkumar7/rishab-cloud)
-4. 💪 Opened PR [#9](https://github.com/rishabkumar7/rishab-cloud/pull/9) in [rishabkumar7/rishab-cloud](https://github.com/rishabkumar7/rishab-cloud)
-5. 🗣 Commented on [#141](https://github.com/learntocloud/linux-ctfs/pull/141#issuecomment-7082004569) in [learntocloud/linux-ctfs](https://github.com/learntocloud/linux-ctfs)
+1. 🎉 Merged PR [#10](https://github.com/rishabkumar7/rishab-cloud/pull/10) in [rishabkumar7/rishab-cloud](https://github.com/rishabkumar7/rishab-cloud)
+2. 💪 Opened PR [#10](https://github.com/rishabkumar7/rishab-cloud/pull/10) in [rishabkumar7/rishab-cloud](https://github.com/rishabkumar7/rishab-cloud)
+3. 🎉 Merged PR [#13](https://github.com/rishabkumar7/CloudNotes/pull/13) in [rishabkumar7/CloudNotes](https://github.com/rishabkumar7/CloudNotes)
+4. 💪 Opened PR [#13](https://github.com/rishabkumar7/CloudNotes/pull/13) in [rishabkumar7/CloudNotes](https://github.com/rishabkumar7/CloudNotes)
+5. 🎉 Merged PR [#9](https://github.com/rishabkumar7/rishab-cloud/pull/9) in [rishabkumar7/rishab-cloud](https://github.com/rishabkumar7/rishab-cloud)
 <!--END_SECTION:activity-->
 
 <br/>
