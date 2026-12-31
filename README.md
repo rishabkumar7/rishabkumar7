@@ -19,7 +19,7 @@ I am a Staff Developer Evangelist at Twilio, co-author of Learn to Cloud, co-hos
 <!-- YOUTUBE-VIDEOS-LIST:START -->
 - [Tech I Am Learning in 2027](https://www.youtube.com/watch?v=YGLk0L5XOB0)
 - [Build a Real-Time Voice AI Agent with Twilio Agent Connect + Gemini Live](https://www.youtube.com/watch?v=ymvL2jryBMs)
-- [How I passed the AWS Generative AI Developer PRO exam](https://www.youtube.com/watch?v=1nMIbz6-uUI)
+- [How I passed the AWS Gen AI Developer Professional exam](https://www.youtube.com/watch?v=1nMIbz6-uUI)
 - [had my aws generative ai developer professional exam this morning!](https://www.youtube.com/shorts/3Lz9N3eAMM0)
 - [Unboxing GitHub Swag before #githubuniverse](https://www.youtube.com/shorts/TJSaWH0yCwg)
 <!-- YOUTUBE-VIDEOS-LIST:END -->
